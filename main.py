@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Wallet Horoscopes for Next Week — make.fun entry.
+"""Wallet Horoscopes for Next Week — make.fun entry (v2).
 
 Writes a single-line horoscope for a crypto wallet, forecasting next week,
 to ``$MAKEFUN_OUTPUT_DIR/entry.txt`` (default ``/output``).
 
 The line is judged by a tired degen on laugh first, then whether it rings
 painfully true of a real wallet's week, then compression and freshness of
-phrasing. So the line is built around one concrete, quotable image — the
-bottom you finally bought installing a basement underneath you — instead of
-stock astrology ("Mercury retrograde") or stock trading slang.
+phrasing. So the line is built around one concrete, quotable image — a
+wallet falling for a token that rugs it by Friday, and calling that a
+situationship — instead of stock astrology ("Mercury retrograde") or stock
+trading slang. "Falls for" does double duty: falling in love, and falling
+for a scam. The rug is the week's punchline; the situationship is the
+wallet refusing to call it what it is.
 
 Standard library only. Deterministic: the same bytes on every run.
 Writes only to ``$MAKEFUN_OUTPUT_DIR/entry.txt`` and nowhere else — never
@@ -19,11 +22,11 @@ import os
 import sys
 
 # Next week's horoscope for a crypto wallet, in one line.
-# 17 whitespace-separated tokens (16 words plus the em dash), 102 characters
+# 19 whitespace-separated tokens (18 words plus the em dash), 95 characters
 # — inside the 20-word cap and the 1-140 character gate, verified locally.
 HOROSCOPE = (
-    "Next week your wallet finally buys the bottom \u2014 "
-    "then watches the bottom install a basement underneath."
+    "Next week your wallet falls for a token that rugs it by Friday \u2014 "
+    "it calls this a situationship."
 )
 
 ENTRY_FILENAME = "entry.txt"
